@@ -8,7 +8,10 @@ A simple, interactive dashboard built with **Streamlit** and **Plotly**. It show
 
 ## Screenshots
 
-*(Add your screenshots here, for example `![Dashboard](dashboard.png)`)*
+<img width="931" height="349" alt="image" src="https://github.com/user-attachments/assets/516f4e5e-461f-4dc3-b484-47b39acfc926" />
+
+
+
 
 ## About the Data
 
