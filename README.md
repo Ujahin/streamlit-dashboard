@@ -2,7 +2,7 @@
 
 A simple, interactive dashboard built with **Streamlit** and **Plotly**. It shows employee data as KPIs and charts, with a department filter and a navy theme.
 
-**Live app:** [Open the dashboard](PASTE-YOUR-STREAMLIT-LINK-HERE)
+**Live app:** [Open the dashboard](https://emp-dashboard-1.streamlit.app/)
 
 > **Note:** All data in this project is **randomly generated sample data**. It does not come from a real company, and none of the numbers represent real people or salaries.
 
